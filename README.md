@@ -327,14 +327,3 @@ If this code or paper helps your research, please cite DTRT:
 }
 ```
 
-This project builds on RelTR:
-
-```bibtex
-@article{cong2023reltr,
-  title={Reltr: Relation transformer for scene graph generation},
-  author={Cong, Yuren and Yang, Michael Ying and Rosenhahn, Bodo},
-  journal={IEEE Transactions on Pattern Analysis and Machine Intelligence},
-  year={2023},
-  publisher={IEEE}
-}
-```
