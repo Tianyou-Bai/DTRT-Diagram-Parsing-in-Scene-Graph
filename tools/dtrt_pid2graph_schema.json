@@ -1,0 +1,20 @@
+{
+  "entities": {
+    "1": "arrow",
+    "2": "background",
+    "3": "connector",
+    "4": "crossing",
+    "5": "general",
+    "6": "inlet/outlet",
+    "7": "instrumentation",
+    "8": "pump",
+    "9": "tank",
+    "10": "valve"
+  },
+  "relations": {
+    "1": "connected_to"
+  },
+  "text_category_ids": [],
+  "symbol_qualifier_relation_ids": [],
+  "connection_qualifier_relation_ids": []
+}
